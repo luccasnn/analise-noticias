@@ -2,7 +2,7 @@
 
 Coleta automática de notícias em tempo real via API, com análise de fontes, volume por dia e horários de pico de publicação.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/luccasnn/scraper-noticias/blob/main/scraper_noticias.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/luccasnn/analise-noticias/blob/main/scraper_noticias.ipynb)
 
 ## Como foi feito
 
